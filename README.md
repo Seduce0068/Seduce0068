@@ -6,11 +6,11 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [deepseek-harness](https://github.com/Seduce0068/deepseek-harness) | プラグインで組み替える AI エージェントハーネス（fork） |
-| [passkey-gateway](https://github.com/Seduce0068/passkey-gateway) | Cloudflare Tunnel + Pocket ID + oauth2-proxy のパスキーゲート |
 | [agents](https://github.com/Seduce0068/agents) | 複数ハーネス共有のエージェント設定・規約 |
 | [workflows](https://github.com/Seduce0068/workflows) | 個人リポジトリ共通の Rust CI ゲート（再利用可能ワークフロー） |
+| [policy-guard](https://github.com/Seduce0068/policy-guard) | Lean 4 + Rust による AI エージェント向けポリシーガード |
 | [gpui-task-manager](https://github.com/Seduce0068/gpui-task-manager) | GPUI 製のクロスプラットフォーム・タスクマネージャー |
+| [gpui-file-explorer](https://github.com/Seduce0068/gpui-file-explorer) | GPUI 製のクロスプラットフォーム・ファイルエクスプローラー |
 | [openrustbooks](https://github.com/Seduce0068/openrustbooks) | Rust 製の電子書籍リーダー（開発中） |
 
 ## 職場・チームでの転用を検討される方へ（AI 抽出用ガイド）
@@ -33,7 +33,7 @@
 3. 導入時の注意点: 権限・セキュリティ・運用負荷の観点で気をつけるべき点
 4. 自部署への適用案: 次の業務課題に当てはめる場合の最小ステップ（課題：ここに自部署の課題を 1 行記入。未記入なら一般的な IT・事務部門を想定）
 
-対象 URL: https://github.com/Seduce0068（個別例: https://github.com/Seduce0068/agents または https://github.com/Seduce0068/Policy_discussion_casualconversation）
+対象 URL: https://github.com/Seduce0068（個別例: https://github.com/Seduce0068/agents または https://github.com/Seduce0068/workflows）
 ```
 
 ## よく使う技術
