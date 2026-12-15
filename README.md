@@ -19,7 +19,7 @@
 ## 職場・チームでの転用を検討される方へ（AI 抽出用ガイド）
 
 ツール本体をそのまま職場へ導入する必要はありません。
-職場で利用許可されている AI（Copilot / ChatGPT / Gemini 等）向けの抽出用プロンプトとライセンス上の扱い（コード実装と設計知見の切り分け）は、統合窓口の **[showcase](https://github.com/Seduce0068/showcase#職場チームでの転用を検討される方へai-抽出用プロンプト)** に一本化しています。
+職場で利用許可されている AI（Copilot / ChatGPT / Gemini 等）向けの抽出用プロンプトは **[showcase（AI 抽出用プロンプト）](https://github.com/Seduce0068/showcase#職場チームでの転用を検討される方へai-抽出用プロンプト)**、コード実装と設計知見のライセンス上の切り分けは **[showcase（ライセンス）](https://github.com/Seduce0068/showcase#ライセンス)** に一本化しています。
 
 ## よく使う技術
 
