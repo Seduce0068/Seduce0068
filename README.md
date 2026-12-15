@@ -12,8 +12,8 @@
 | [public-notes](https://github.com/Seduce0068/public-notes) | OKF 形式の技術設計ノート・ADR・LLM 評価レポート集 |
 | [passkey-gateway-template](https://github.com/Seduce0068/passkey-gateway-template) | Cloudflare Tunnel + Pocket ID + oauth2-proxy + Caddy パスキーゲートウェイテンプレート |
 | [policy-guard](https://github.com/Seduce0068/policy-guard) | Lean 4 + Rust による AI エージェント向けポリシーガード |
-| [workflows](https://github.com/Seduce0068/workflows) | 個人リポジトリ共通の Rust CI ゲート（再利用可能ワークフロー） |
-| [gpui-task-manager](https://github.com/Seduce0068/gpui-task-manager) | GPUI 製のクロスプラットフォーム・タスクマネージャー |
+| [workflows](https://github.com/Seduce0068/workflows) | 個人リポジトリ共通の Rust CI / セキュリティゲート（rust-gates・secret-gates、再利用可能ワークフロー） |
+| [gpui-task-manager](https://github.com/Seduce0068/gpui-task-manager) | GPUI 製のクロスプラットフォーム・システムタスクマネージャー（native + wasm） |
 | [system-all-update](https://github.com/Seduce0068/system-all-update) | Ubuntu 系 / Termux 向けの依存ゼロ Rust システム一括更新ツール |
 
 ## 職場・チームでの転用を検討される方へ（AI 抽出用ガイド）
