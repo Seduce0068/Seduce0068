@@ -12,8 +12,10 @@
 | [public-notes](https://github.com/Seduce0068/public-notes) | OKF 形式の技術設計ノート・ADR・LLM 評価レポート集 |
 | [passkey-gateway-template](https://github.com/Seduce0068/passkey-gateway-template) | Cloudflare Tunnel + Pocket ID + oauth2-proxy + Caddy パスキーゲートウェイテンプレート |
 | [policy-guard](https://github.com/Seduce0068/policy-guard) | Lean 4 + Rust による AI エージェント向けポリシーガード |
-| [workflows](https://github.com/Seduce0068/workflows) | 個人リポジトリ共通の Rust CI / セキュリティゲート（rust-gates・secret-gates、再利用可能ワークフロー） |
+| [patch-gate](https://github.com/Seduce0068/patch-gate) | DSH の上流更新とローカルパッチの fail-closed 検証ゲート（Gate 0–4） |
+| [workflows](https://github.com/Seduce0068/workflows) | 個人リポジトリ共通の Rust CI / セキュリティゲート（`rust-gates` / `secret-gates`、再利用可能ワークフロー） |
 | [gpui-task-manager](https://github.com/Seduce0068/gpui-task-manager) | GPUI 製のクロスプラットフォーム・システムタスクマネージャー（native + wasm） |
+| [gpui-file-explorer](https://github.com/Seduce0068/gpui-file-explorer) | GPUI 製のクロスプラットフォーム・ファイルエクスプローラー |
 | [system-all-update](https://github.com/Seduce0068/system-all-update) | Ubuntu 系 / Termux 向けの依存ゼロ Rust システム一括更新ツール |
 
 ## 職場・チームでの転用を検討される方へ（AI 抽出用ガイド）
@@ -27,9 +29,8 @@
 
 ## CI と品質
 
-個人リポジトリの Rust CI は [workflows](https://github.com/Seduce0068/workflows) の
-`rust-gates.yml@v1` と `secret-gates.yml@v1` へ委譲しています。
-シークレットスキャンはコミット前と CI の両方で実行します。
+主な個人リポジトリの CI は [workflows](https://github.com/Seduce0068/workflows) の再利用可能ワークフロー（`rust-gates.yml` / `secret-gates.yml`、コミット SHA 固定）へ委譲しています（採用状況はリポジトリごとに異なります）。
+シークレットスキャンはローカルの pre-commit と対応リポジトリの CI で実行します。
 
 ---
 
