@@ -13,7 +13,7 @@
 | [passkey-gateway-template](https://github.com/Seduce0068/passkey-gateway-template) | Cloudflare Tunnel + Pocket ID + oauth2-proxy + Caddy パスキーゲートウェイテンプレート |
 | [policy-guard](https://github.com/Seduce0068/policy-guard) | Lean 4 + Rust による AI エージェント向けポリシーガード |
 | [patch-gate](https://github.com/Seduce0068/patch-gate) | DSH の上流更新とローカルパッチの fail-closed 検証ゲート（Gate 0–4） |
-| [workflows](https://github.com/Seduce0068/workflows) | 個人リポジトリ共通の Rust CI / セキュリティゲート（`rust-gates` / `secret-gates`、再利用可能ワークフロー） |
+| [workflows](https://github.com/Seduce0068/workflows) | 個人リポジトリ共通の Rust CI / セキュリティゲート（`rust-gates` / `secret-gates` / `security-gates`、再利用可能ワークフロー） |
 | [gpui-task-manager](https://github.com/Seduce0068/gpui-task-manager) | GPUI 製のクロスプラットフォーム・システムタスクマネージャー（native + wasm） |
 | [gpui-file-explorer](https://github.com/Seduce0068/gpui-file-explorer) | GPUI 製のクロスプラットフォーム・ファイルエクスプローラー |
 | [system-all-update](https://github.com/Seduce0068/system-all-update) | Ubuntu 系 / Termux 向けの依存ゼロ Rust システム一括更新ツール |
@@ -29,7 +29,7 @@
 
 ## CI と品質
 
-主な個人リポジトリの CI は [workflows](https://github.com/Seduce0068/workflows) の再利用可能ワークフロー（`rust-gates.yml` / `secret-gates.yml`、コミット SHA 固定）へ委譲しています（採用状況はリポジトリごとに異なります）。
+主な個人リポジトリの CI は [workflows](https://github.com/Seduce0068/workflows) の再利用可能ワークフロー（`rust-gates.yml` / `secret-gates.yml` / `security-gates.yml`、コミット SHA 固定）へ委譲しています（採用状況はリポジトリごとに異なります）。
 シークレットスキャンはローカルの pre-commit と対応リポジトリの CI で実行します。
 
 ---
