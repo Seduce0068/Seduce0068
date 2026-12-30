@@ -35,3 +35,14 @@
 ---
 
 <sub>この README は自動化された作業で維持しています。</sub>
+
+## 支援について / Support
+
+これらのソフトウェア・資料は無料で利用できます。開発の応援として、JPYC によるコーヒー 1 杯分の任意支援をいただけると励みになります（対価・優先サポート等の見返りはありません）。
+
+This software and its documentation are free to use. Voluntary JPYC tips are appreciated if you find them helpful (no perks or priority support are provided in return).
+
+- **OpenPay（QR / ウォレット接続・Tip link）**: [OpenPay (JPYC)](https://open-pay.jp/tip/0x0489763d8eE34767ef409A814f274B1f46D45f9C?token=jpyc&name=Seduce0068&color=%232563eb)
+- **直接送金 / Direct transfer（Polygon 推奨 / Polygon recommended）**: `0x0489763d8eE34767ef409A814f274B1f46D45f9C`
+  - 同一アドレスで Avalanche C-Chain / Kaia / Ethereum 上の JPYC も受け取れますが、ガス代を抑えるため Polygon での送金を推奨しています。
+  - The same address also accepts JPYC on Avalanche C-Chain, Kaia, and Ethereum, though Polygon is recommended for low gas fees.
